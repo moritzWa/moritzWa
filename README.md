@@ -45,7 +45,7 @@ Product engineer + founder. I build AI and collaboration products end to end, fr
 <summary>Other Projects</summary>
   
 2026
-- [**ByNow**](https://github.com/moritzWa/bynow) - Chrome new tab that compares your milestones with 89 other lives at the same age ([install](https://github.com/moritzWa/bynow#try-it-in-chrome))
+- [**ByNow**](https://github.com/moritzWa/bynow) - Chrome new tab that compares your milestones with 89 other lives at the same age ([Chrome Web Store](https://chromewebstore.google.com/detail/bynow/maidgndkdpkhaimmifeobeichofdciea))
 - [**Open Slack Links in Browser**](https://github.com/moritzWa/open-slack-links-in-browser) - Opens Slack archive links in the browser instead of the desktop app
 - [**voizecode**](https://github.com/moritzWa/voizecode) - ChatGPT voice mode for coding agents - talk to your coding agent on a walk
 - [**Athens**](https://tryathens.com) - Cursor for writing - markdown-based WYSIWYG editor with AI suggestions, collaboration, and Google Docs import
