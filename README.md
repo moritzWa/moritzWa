@@ -46,11 +46,14 @@ Product engineer + founder. I build AI and collaboration products end to end, fr
   
 2026
 - [**ByNow**](https://github.com/moritzWa/bynow) - Chrome new tab that compares your milestones with 89 other lives at the same age ([Chrome Web Store](https://chromewebstore.google.com/detail/bynow/maidgndkdpkhaimmifeobeichofdciea))
+- [**Timeglass**](https://github.com/moritzWa/timeglass) - A native Mac timer. Type `10m` and press Enter. The alarm still fires if you quit the app.
+- [**DiagramBench**](https://diagram-bench.pages.dev/) - A 50-task pilot comparing how eight AI models draw scientific figures from written briefs ([repo](https://github.com/moritzWa/diagram-bench)).
+- [**PitPat Bar**](https://github.com/moritzWa/pitpat-menubar) - Start, stop, and adjust a PitPat walking pad over Bluetooth from the Mac menu bar.
 - [**Open Slack Links in Browser**](https://github.com/moritzWa/open-slack-links-in-browser) - Opens Slack archive links in the browser instead of the desktop app
 - [**voizecode**](https://github.com/moritzWa/voizecode) - ChatGPT voice mode for coding agents - talk to your coding agent on a walk
 - [**Athens**](https://tryathens.com) - Cursor for writing - markdown-based WYSIWYG editor with AI suggestions, collaboration, and Google Docs import
 - [**Visual Wayback**](https://visualwayback.com/) - A visual Wayback Machine timeline with changes-only browsing ([github repo](https://github.com/moritzWa/visual-wayback))
-- [**Clipglass**](https://github.com/moritzWa/clip) - Native macOS clipboard manager in Rust: searchable history, screenshot OCR, image previews, and batch paste
+- [**Clipglass**](https://github.com/moritzWa/clipglass) - Native macOS clipboard manager in Rust: searchable history, screenshot OCR, image previews, and batch paste
 - [**Agent Bouncer**](https://github.com/moritzWa/agent-bouncer) - A bouncer for your CPU and RAM: a first-come-first-served queue for heavy jobs, built for many parallel coding agents
 - [**BetterAgentView**](https://betteragentview.com) - All your coding agents in one terminal: Claude Code, Codex, OpenCode, Cursor and more ([github repo](https://github.com/moritzWa/BetterAgentView))
 - [**Cubicle**](https://github.com/moritzWa/cubicle) - A persistent, authenticated computer for your coding agent, over MCP
