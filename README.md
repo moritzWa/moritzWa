@@ -54,7 +54,7 @@ Product engineer + founder. I build AI and collaboration products end to end, fr
 - [**Athens**](https://tryathens.com) - Cursor for writing - markdown-based WYSIWYG editor with AI suggestions, collaboration, and Google Docs import
 - [**Visual Wayback**](https://visualwayback.com/) - A visual Wayback Machine timeline with changes-only browsing ([github repo](https://github.com/moritzWa/visual-wayback))
 - [**Clipglass**](https://github.com/moritzWa/clipglass) - Native macOS clipboard manager in Rust: searchable history, screenshot OCR, image previews, and batch paste
-- [**Tuneglass**](https://github.com/moritzWa/tuneglass) - Native macOS glass overlay for Spotify: skip tracks and switch between recent playlists from the keyboard
+- [**Tuneglass**](https://github.com/moritzWa/tuneglass) - Native macOS glass overlay for Spotify and SoundCloud: skip tracks and switch between recent playlists from the keyboard
 - [**Agent Bouncer**](https://github.com/moritzWa/agent-bouncer) - A bouncer for your CPU and RAM: a first-come-first-served queue for heavy jobs, built for many parallel coding agents
 - [**BetterAgentView**](https://betteragentview.com) - All your coding agents in one terminal: Claude Code, Codex, OpenCode, Cursor and more ([github repo](https://github.com/moritzWa/BetterAgentView))
 - [**Cubicle**](https://github.com/moritzWa/cubicle) - A persistent, authenticated computer for your coding agent, over MCP
