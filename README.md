@@ -30,7 +30,7 @@ Product engineer + founder. I build AI and collaboration products end to end, fr
 
 **[Cronus](https://cronushq.com)** - AI screen time app. Trained on-device categorization model ([blog post](https://cronushq.com/blog/ai-time-tracking-categorization-model))
 
-**[Understand Reader](https://understandreader.com)** - Bookmarking app that reads your saves aloud, keeps your highlights and shows you what to read next
+**[Understand Reader](https://understandreader.com)** - Social bookmarking app with a recommendation engine and a built-in voice AI tutor. Embeds 80k+ articles in pgvector and ranks them against what you saved and read, with an LLM curator agent that searches the web for what is missing. Public profiles and follows feed the same ranking. The tutor pairs a realtime speech-to-speech talker with a separate reasoning model that decides what to teach, using tools for the article, web search and memory ([how it works](https://scalingknowledge.substack.com/i/223359140/voice-tutor-understandtutorcom))
 
 **[BenchFlow](http://benchflow.ai/)** - Raised $850k from Jeff Dean (Chief Scientist @ Google) and others to build HuggingFace for evals
 
